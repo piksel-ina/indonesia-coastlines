@@ -593,7 +593,7 @@ pure-eval==0.2.3
     # via stack-data
 py==1.11.0
     # via retry
-pyarrow==16.1.0
+pyarrow==17.0.0
     # via
     #   coastlines (setup.py)
     #   dask
