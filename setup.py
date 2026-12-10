@@ -33,7 +33,7 @@ REQUIRED = [
     "odc_ui",
     "pandas",
     "psycopg2-binary",
-    "pyarrow",
+    "pyarrow>=17,<18",
     "pydantic",
     "pyproj",
     "pyTMD @ git+https://github.com/piksel-ina/pyTMD.git@2.2.9-with-INATIDES",
@@ -52,7 +52,7 @@ REQUIRED = [
     "xarray",
     "pyyaml",
     "dea-intertidal",
-    "dep-tools @ git+https://github.com/digitalearthpacific/dep-tools.git",
+    "dep-tools @ git+https://github.com/digitalearthpacific/dep-tools.git@fb8667b40bff46caf34193fe522b35f607020196",
 ]
 
 # Package metadata
